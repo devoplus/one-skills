@@ -1,9 +1,9 @@
 ---
 name: one-data-and-exports
-description: Bir Devoplus One uygulaması kayıt tutacaksa (bakım kaydı, denetim, envanter, ziyaret gibi) ya da kullanıcı Excel, CSV, çıktı veya PDF isterse kullanın. one.data.json veri modeli, one data generate, createCrudHandler ile hazır kayıt uçları ve toXlsx / toCsv / renderPrintableReport ile dışa aktarmayı anlatır.
+description: Bir Devoplus One App kayıt tutacaksa (bakım kaydı, denetim, envanter, ziyaret gibi) ya da kullanıcı Excel, CSV, çıktı veya PDF isterse kullanın. one.data.json veri modeli, one data generate, createCrudHandler ile hazır kayıt uçları ve toXlsx / toCsv / renderPrintableReport ile dışa aktarmayı anlatır.
 ---
 
-# Devoplus One: veri modeli, kayıt işlemleri ve dışa aktarma
+# Devoplus One App: veri modeli, kayıt işlemleri ve dışa aktarma
 
 Ayrıntılı belgeler (kurulum prompt'unun geldiği adreste): `/docs/data-model.md`, `/docs/exports.md`, `/docs/sdk.md`.
 

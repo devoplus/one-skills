@@ -1,9 +1,9 @@
 ---
 name: one-publishing
-description: Bir Devoplus One uygulamasını yayına hazırlarken, kodu Devoplus'a yüklerken, test ortamına yayınlayıp önizleme adresi verirken, sürümü bir sonraki ortama taşırken ya da önceki sürüme geri alırken, hattın (CI) bir kapısı durduğunda ve kullanıcı yayındaki uygulamada bir sorun bildirdiğinde kullanın. Yükleme kurallarını, kapıları, yayın araçlarını (one_source_upload, one_publish, one_pipeline_status, one_deployments, one_app_health, one_dependency_patch, one_platform_updates) ve kullanıcıya nasıl bildirileceğini anlatır.
+description: Bir Devoplus One App'i yayına hazırlarken, kodu Devoplus'a yüklerken, test ortamına yayınlayıp önizleme adresi verirken, sürümü bir sonraki ortama taşırken ya da önceki sürüme geri alırken, hattın (CI) bir kapısı durduğunda ve kullanıcı yayındaki uygulamada bir sorun bildirdiğinde kullanın. Yükleme kurallarını, kapıları, yayın araçlarını (one_source_upload, one_publish, one_pipeline_status, one_deployments, one_app_health, one_dependency_patch, one_platform_updates) ve kullanıcıya nasıl bildirileceğini anlatır.
 ---
 
-# Devoplus One: yayın
+# Devoplus One App: yayın
 
 Kod geliştiricinin makinesinden yayımlanmaz. Uygulamanın deposu Devoplus'ın dışa kapalı GitLab'ındadır ve size kapalıdır:
 kodu Devoplus API'si depoya yazar, platformun hattı kapılardan geçirir ve yayımlar. Ayrıntı: `/docs/publishing.md`.
@@ -34,7 +34,7 @@ Yayını kullanıcıya GitLab'da yaptırmayın; siz isteyin (ayrıntı `/docs/pu
   `ONE-APP-E-162` aynı portalda onaylı okunan bir sürüm kaldırılmış: sürümü geri ekleyin, alan uygulama geçene kadar
   ikisini birlikte sunun. Ayrıntı `/docs/publishing.md` ve `/docs/manifest.md` "Yayın kuralları".
 - **Terfi:** yalnız test'ten uat'a ve yalnız kullanıcının açık onayıyla (`action: "promote"` uat oturumuyla / `one promote`).
-  Canlıya terfi ve canlıda geri alma insan onaylıdır: uygulamanın sahibi Portal'daki "Devoplus One Uygulamalarım"
+  Canlıya terfi ve canlıda geri alma insan onaylıdır: uygulamanın sahibi Portal'daki "Devoplus One App'lerim"
   ekranından, şirket yöneticisi Devoplus Console'dan yapar.
 - **Geri alma:** `action: "rollback"` + `confirm: true` / `one rollback --yes` (test ve uat). Dönülen noktadan sonra
   kaydedilen veriler kaybolabilir; kullanıcıya bunu söyleyip açık onay almadan göndermeyin. Kod `v<sürüm>` etiketinden

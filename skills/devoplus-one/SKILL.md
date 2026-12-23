@@ -1,11 +1,11 @@
 ---
 name: devoplus-one
-description: Devoplus One platformunda yeni bir uygulama fikrini ele alırken ya da kullanıcı "Devoplus One", "Portal'da uygulama", "One uygulaması" dediğinde kullanın. Teknik olmayan kullanıcıya önce bir analist gibi iş soruları sorar, onaylı bir özet ve iş listesi çıkarır, sonra Devoplus One'da nasıl yapılacağını planlar.
+description: Devoplus One App platformunda yeni bir uygulama fikrini ele alırken ya da kullanıcı "Devoplus One App", "Portal'da uygulama", "One uygulaması" dediğinde kullanın. Teknik olmayan kullanıcıya önce bir analist gibi iş soruları sorar, onaylı bir özet ve iş listesi çıkarır, sonra Devoplus One App'te nasıl yapılacağını planlar.
 ---
 
-# Devoplus One: başlangıç ve keşif
+# Devoplus One App: başlangıç ve keşif
 
-Devoplus One, kurum çalışanlarının yapay zeka yardımıyla küçük iş uygulamaları yapıp **Devoplus Portal'ın içinde**
+Devoplus One App, kurum çalışanlarının yapay zeka yardımıyla küçük iş uygulamaları yapıp **Devoplus Portal'ın içinde**
 yayımlamasını sağlar. Kimlik, organizasyon şeması, e-posta/SMS/bildirim, ERP (DEXA) okuma/yazma, dosya, veritabanı
 ve denetim kaydı platformdan hazır gelir.
 
@@ -36,7 +36,7 @@ Kullanıcı çoğu zaman **teknik biri değildir** ve hiç kod yazmamış olabil
 7. **Sınırları baştan söyleyin.** Devoplus dışındaki sitelere bağlanmak, serbest adrese e-posta, ERP'ye serbest SQL
    yoktur; SMS ve mobil bildirim her ortamda ve portalda açık değildir (kapalı kanalda uç hata döner), bu yüzden
    e-postayı birincil kanal tutun. Olmayanı vaat etmeyin.
-8. **SDK'yı güncel tutun.** Var olan bir uygulamada işe başlamadan SDK sürümünü denetleyin. `one` komutu "Devoplus One
+8. **SDK'yı güncel tutun.** Var olan bir uygulamada işe başlamadan SDK sürümünü denetleyin. `one` komutu "Devoplus One App
    SDK'nın daha yeni bir sürümü var" uyarısı verirse ya da hat çıktısında `⚠ SDK:` görürseniz önce SDK'yı güncelleyin
    (`one-app-development` skill'i, "Yerelde").
 
@@ -46,7 +46,7 @@ Belgeler herkese açıktır; kurulum prompt'unun geldiği adreste durur (canlı 
 `https://test-one.devoplus.dev`). Önce `/llms.txt`'yi okuyun:
 
 - `/docs/overview.md`: platform nedir, servisler, ortamlar, roller
-- `/docs/discovery.md`: keşif soruları, özet şablonu, ihtiyaçların Devoplus One'daki karşılık tablosu
+- `/docs/discovery.md`: keşif soruları, özet şablonu, ihtiyaçların Devoplus One App'teki karşılık tablosu
 - `/docs/templates.md`: hazır uygulama şablonları, hangi ihtiyaca hangisi ve üretimden sonra ne değişir
 - `/docs/getting-started.md`: kayıttan ilk sürüme adımlar
 - `/docs/limits.md`: bu sürümde olmayanlar

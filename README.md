@@ -1,7 +1,7 @@
-# Devoplus One: yapay zeka ajanları için skill paketi
+# Devoplus One App: yapay zeka ajanları için skill paketi
 
-Devoplus One uygulamalarını geliştiren yapay zeka ajanlarına (Claude Code, Codex, Cursor ve diğerleri) platformun
-kurallarını öğreten skill'ler. Kurulum için Devoplus One kurulum sayfasındaki prompt'u ajanınıza verin; ajan bu paketi
+Devoplus One App'leri geliştiren yapay zeka ajanlarına (Claude Code, Codex, Cursor ve diğerleri) platformun
+kurallarını öğreten skill'ler. Kurulum için Devoplus One App kurulum sayfasındaki prompt'u ajanınıza verin; ajan bu paketi
 kendisi kurar.
 
 | Skill | Ne zaman |

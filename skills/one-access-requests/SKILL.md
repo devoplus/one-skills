@@ -1,9 +1,9 @@
 ---
 name: one-access-requests
-description: Bir Devoplus One uygulaması kayıt, portala kurulum, ERP (DEXA) sorgusu ya da işlemi, uygulama izni ataması veya yeni bir yetki alanı gerektirdiğinde kullanın. Talebi Devoplus One MCP aracıyla (ya da one request komutuyla) yöneticiye gönderir ve kullanıcıya sade dille bildirir.
+description: Bir Devoplus One App kayıt, portala kurulum, ERP (DEXA) sorgusu ya da işlemi, uygulama izni ataması veya yeni bir yetki alanı gerektirdiğinde kullanın. Talebi Devoplus One App MCP aracıyla (ya da one request komutuyla) yöneticiye gönderir ve kullanıcıya sade dille bildirir.
 ---
 
-# Devoplus One: erişim talebi
+# Devoplus One App: erişim talebi
 
 Eksik bir izni kullanıcıya teknik adım olarak anlatmayın; **talebi kendiniz gönderin**. Talep izni kendiliğinden
 vermez; yönetici Devoplus Console'da onaylar, sonuç e-postayla bildirilir. Ayrıntı: `/docs/access-requests.md`.

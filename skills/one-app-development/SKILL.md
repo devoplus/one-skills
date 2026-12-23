@@ -1,9 +1,9 @@
 ---
 name: one-app-development
-description: Bir Devoplus One uygulamasının kodunu yazarken ya da değiştirirken kullanın (one.manifest.json, @devoplus/one-sdk, src/index.ts, src/agent.ts, migrations, AGENTS.md, AGENT_GUIDE.md). Kimlik, veritabanı, dosya, önbellek, organizasyon şeması, e-posta/SMS/bildirim, DEXA, denetim kaydı ve Devoplus yapay zekasıyla iki yönlü çalışmanın doğru kullanımını anlatır.
+description: Bir Devoplus One App'in kodunu yazarken ya da değiştirirken kullanın (one.manifest.json, @devoplus/one-sdk, src/index.ts, src/agent.ts, migrations, AGENTS.md, AGENT_GUIDE.md). Kimlik, veritabanı, dosya, önbellek, organizasyon şeması, e-posta/SMS/bildirim, DEXA, denetim kaydı ve Devoplus yapay zekasıyla iki yönlü çalışmanın doğru kullanımını anlatır.
 ---
 
-# Devoplus One: uygulama geliştirme
+# Devoplus One App: uygulama geliştirme
 
 Uygulama deposunda **ilk iş `AGENTS.md`'yi okuyun**; kurallar bağlayıcıdır. Ayrıntılı başvurular (kurulum
 prompt'unun geldiği adreste): `/docs/sdk.md`, `/docs/manifest.md`, `/docs/app-rules.md`.
@@ -78,7 +78,7 @@ E-posta, SMS, mobil bildirim ve ERP'ye yazma kullanıcının Portal'da ayrıca o
 
 **Önce SDK sürümü.** Var olan bir uygulamada işe başlamadan kurulu sürümü (`pnpm list @devoplus/one-sdk`) kanaldaki en
 yeni sürümle (`npm view @devoplus/one-sdk dist-tags`, ön sürüm kuruluysa `next`) karşılaştırın. `one` komutu kurulu SDK
-eskiyse "Devoplus One SDK'nın daha yeni bir sürümü var" uyarısını ve güncelleme komutunu yazar; komut durmaz. Uyarıyı
+eskiyse "Devoplus One App SDK'nın daha yeni bir sürümü var" uyarısını ve güncelleme komutunu yazar; komut durmaz. Uyarıyı
 görürseniz başka bir işe geçmeden güncelleyin (`pnpm add @devoplus/one-sdk@latest` (kurulu SDK ön sürümse `@next`), ardından `npx one upgrade` (sürümü tam sabitler, `one.manifest.json` `sdkVersion` alanını ve `AGENTS.md`'nin platform kuralları bölümünü yazar)), testleri ve
 `one build`'i çalıştırın, `package.json`, `pnpm-lock.yaml`, `one.manifest.json`, `one.platform-state.json` ve `AGENTS.md`'yi
 kodla birlikte yükleyin.
